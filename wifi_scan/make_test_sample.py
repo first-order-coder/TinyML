@@ -13,7 +13,7 @@ OUT_H = ROOT / "uji_test_sample.h"
 val = pd.read_csv(VAL_CSV)
 
 with open(TOP64_JSON, "r", encoding="utf-8") as f:
-    top64_cols = json.load(f)
+    top64_cols = json.load(f)sda
 
 # Raw RSSI values as stored in CSV (includes 100 for "not seen")
 raw = val.loc[ROW, top64_cols].to_numpy(dtype=np.int16)
